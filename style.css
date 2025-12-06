@@ -1,0 +1,64 @@
+/* ===== Global Dark Theme ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+    transition: background 0.4s, color 0.4s;
+}
+
+/* ===== Card ===== */
+.card {
+    width: 350px;
+    margin: 90px auto;
+    padding: 25px;
+    border-radius: 20px;
+    background: #1d1d1d;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(255, 255, 255, 0.05);
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* ===== Buttons (Common) ===== */
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* ===== Glow Button ===== */
+.glow-btn {
+    background: linear-gradient(90deg, #8a5cff, #ff6dcf);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.glow-btn:hover {
+    box-shadow: 0 0 15px #b084ff;
+    transform: scale(1.05);
+}
+
+/* ===== Normal Button ===== */
+.normal-btn {
+    background: #eee;
+    color: #000;
+}
+
+.normal-btn:hover {
+    transform: scale(1.05);
+}
